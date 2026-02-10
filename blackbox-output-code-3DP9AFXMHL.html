@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rolax Watches - Luxury Timepieces</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background-color: #333; color: white; padding: 20px; text-align: center; }
+        nav { background-color: #222; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        section { padding: 20px; max-width: 1200px; margin: auto; }
+        .product { display: inline-block; width: 30%; margin: 10px; background: white; padding: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        footer { background-color: #333; color: white; text-align: center; padding: 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Rolax Watches</h1>
+        <p>Timeless Elegance Since 2023</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section id="home">
+        <h2>Welcome to Rolax Watches</h2>
+        <p>Discover our collection of premium watches crafted for style and precision.</p>
+    </section>
+    <section id="products">
+        <h2>Our Products</h2>
+        <div class="product">
+            <h3>Classic Gold</h3>
+            <p>$500</p>
+            <img src="https://via.placeholder.com/200" alt="Classic Gold Watch">
+        </div>
+        <div class="product">
+            <h3>Silver Elegance</h3>
+            <p>$450</p>
+            <img src="https://via.placeholder.com/200" alt="Silver Elegance Watch">
+        </div>
+        <div class="product">
+            <h3>Black Sport</h3>
+            <p>$400</p>
+            <img src="https://via.placeholder.com/200" alt="Black Sport Watch">
+        </div>
+    </section>
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Rolax Watches is a fictional brand dedicated to creating high-quality timepieces inspired by luxury designs.</p>
+    </section>
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: info@rolaxwatches.com</p>
+    </section>
+    <footer>
+        <p>&copy; 2023 Rolax Watches. All rights reserved.</p>
+    </footer>
+    <script>
+        // Simple JS for smooth scrolling
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
