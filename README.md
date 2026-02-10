@@ -1,2 +1,13 @@
 # Best-rolex-to-buy
-Rolax Watches is a product showcase website designed to display luxury-inspired watches in a simple and elegant way. The website is fast, responsive, and easy to navigate, making it ideal for small businesses and online product displays.
+
+A modern single-page Rolex watches showcase website with a luxury dark theme and a responsive watch gallery.
+
+## Run locally
+
+Open `index.html` directly in your browser, or run:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.

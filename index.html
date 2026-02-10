@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rolex Watches | Luxury Timepieces</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --gold: #d4af37;
+      --text: #f5f5f5;
+      --muted: #b8bcc8;
+      --accent: #1e3a2f;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg, #0b0d12 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 70vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 2rem;
+      background: radial-gradient(circle at top, rgba(212, 175, 55, 0.25), rgba(15, 17, 21, 0.95));
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 4rem);
+      letter-spacing: 1px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 1rem auto 0;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    .cta {
+      margin-top: 1.5rem;
+      display: inline-block;
+      text-decoration: none;
+      color: #0b0d12;
+      background: var(--gold);
+      padding: 0.8rem 1.4rem;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem 1.2rem 3rem;
+    }
+
+    .section-title {
+      margin: 0 0 1rem;
+      color: var(--gold);
+      font-size: 1.8rem;
+    }
+
+    .intro {
+      margin-bottom: 2rem;
+      color: var(--muted);
+      max-width: 760px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-body {
+      padding: 0.9rem 1rem 1.1rem;
+    }
+
+    .card-body h3 {
+      margin: 0;
+      font-size: 1.1rem;
+    }
+
+    .price {
+      color: var(--gold);
+      font-weight: 700;
+      margin: 0.4rem 0 0;
+    }
+
+    .about {
+      margin-top: 2.2rem;
+      background: var(--accent);
+      border-radius: 14px;
+      padding: 1.2rem;
+      color: #dbe7e0;
+    }
+
+    footer {
+      text-align: center;
+      color: #98a0af;
+      padding: 1.2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <h1>Rolex Watches Showcase</h1>
+      <p>
+        Explore iconic Rolex-inspired styles made for collectors and enthusiasts who value timeless design and precision.
+      </p>
+      <a class="cta" href="#collection">Explore Collection</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="collection">
+      <h2 class="section-title">Featured Collection</h2>
+      <p class="intro">
+        A curated visual gallery of luxury watch styles. Each model combines elegant aesthetics with high-performance craftsmanship.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80" alt="Rolex-style classic steel watch" />
+          <div class="card-body">
+            <h3>Submariner Style</h3>
+            <p class="price">$12,500</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=900&q=80" alt="Rolex-style luxury gold watch" />
+          <div class="card-body">
+            <h3>Day-Date Gold</h3>
+            <p class="price">$18,400</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=900&q=80" alt="Rolex-style green dial watch" />
+          <div class="card-body">
+            <h3>GMT-Master Green Dial</h3>
+            <p class="price">$16,900</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?auto=format&fit=crop&w=900&q=80" alt="Rolex-style sporty black watch" />
+          <div class="card-body">
+            <h3>Explorer Black</h3>
+            <p class="price">$10,950</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>About This Site</h2>
+      <p>
+        This website is a sleek single-page layout built to present premium Rolex watch visuals, product highlights, and brand-inspired storytelling in a modern, mobile-friendly format.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Rolex Watches Showcase. All rights reserved.
+  </footer>
+</body>
+</html>
